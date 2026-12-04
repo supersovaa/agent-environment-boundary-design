@@ -7,6 +7,12 @@ description: Use when designing or revising how a decision-making agent interact
 
 In this single-user AI-agent design workflow, establish the contract where control passes between agent and environment. When successive selections affect learning or evaluation, define which selections count as one action.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | エージェントと環境の観測・判断・進行の境界を設計する |
+
 ## Establish the interaction contract
 
 Start from settled requirements, authoritative domain rules, and the environment's existing design canon. Define the externally meaningful contract for the behavior in scope:
